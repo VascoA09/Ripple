@@ -1,7 +1,7 @@
 ---
 type: registry
 scope: components
-last_updated: 2026-11-17
+last_updated: 2026-12-17
 ---
 
 # Component Registry
@@ -12,7 +12,7 @@ last_updated: 2026-11-17
 | [Data Grid](data-grid.md) | stable | 1.0.0 | 2026-04-02 | Vasco Antunes | TBD | data, table, display |
 | [Avatar](avatar.md) | draft | 0.1.0 | 2026-09-14 | Vasco Antunes | [Ripple UI Kit](https://www.figma.com/design/27P4iW2jvpQMmTps5dZFYE/Ripple-UI-Kit?node-id=21219-80) | display, identity |
 | [Badge](badge.md) | draft | 0.1.0 | 2026-03-19 | Vasco Antunes | TBD | display, status |
-| [Banner Alert](banner-alert.md) | draft | 0.1.0 | 2026-03-19 | Vasco Antunes | TBD | feedback, status |
+| [Banner Alert](banner-alert.md) | review | 0.2.0 | 2026-12-17 | Vasco Antunes | TBD | feedback, status |
 | [Breadcrumbs](breadcrumbs.md) | draft | 0.1.0 | 2026-03-19 | Vasco Antunes | TBD | navigation |
 | [Button](button.md) | draft | 0.1.1 | 2026-11-17 | Vasco Antunes | TBD | action, form |
 | [Button Group](button-group.md) | review | 0.1.0 | 2026-11-17 | Vasco Antunes | [Unit4 design kit](https://www.figma.com/design/t3ssULnSKXkCRP38TLMxiL/Unit4-design-kit?node-id=17087-787) | action, selection, layout |
@@ -60,8 +60,8 @@ last_updated: 2026-11-17
 
 | Status | Count |
 |--------|-------|
-| Draft | 42 |
-| Review | 2 |
+| Draft | 41 |
+| Review | 3 |
 | Stable | 1 |
 | Deprecated | 1 |
 
